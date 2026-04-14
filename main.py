@@ -16,3 +16,5 @@ df.hist(figsize=(10,8))
 plt.show()
 
 print(df.corr())
+
+df['feature_sum'] = df.select_dtypes(include='number').sum(axis=1)
